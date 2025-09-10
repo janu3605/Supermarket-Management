@@ -1,23 +1,32 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Dependencies
+node_modules/
+*.log
 
-# dependencies
-/node_modules
-/.pnp
-.pnp.js
+# Build output
+build/
+dist/
+out/
+release/
+*.exe
+*.dmg
 
-# testing
-/coverage
+# SQLite database file
+*.db
 
-# production
-/build
+# Environment variables
+.env
 
-# misc
+# OS-specific
 .DS_Store
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+Thumbs.db
 
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# Electron/Packaging
+*.asar
+
+# Editor configs
+.vscode/
+.idea/
+
+# Temp files
+*.tmp
+*.swp
